@@ -7,6 +7,8 @@ export interface CommerceAdapter {
   categoryUrl(category: Category): string | null;
 }
 
+// Public, user-designated storefront. An environment override remains available.
+const origin = process.env.SHOPLINE_STORE_URL ?? "https://www.tko101.com.hk";
 const paths: Record<Category, string | undefined> = {
   gpu: process.env.SHOPLINE_GPU_PATH,
   cpu: process.env.SHOPLINE_CPU_PATH,
@@ -15,7 +17,6 @@ const paths: Record<Category, string | undefined> = {
 };
 
 export const commerce: CommerceAdapter = {
-  storeUrl: () => shoplineUrl(process.env.SHOPLINE_STORE_URL),
-  categoryUrl: (category) =>
-    shoplineUrl(process.env.SHOPLINE_STORE_URL, paths[category] || "/"),
+  storeUrl: () => shoplineUrl(origin),
+  categoryUrl: (category) => shoplineUrl(origin, paths[category] || "/"),
 };
