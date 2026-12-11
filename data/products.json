@@ -1,0 +1,1693 @@
+{
+  "asOf": "2026-12-11",
+  "currency": "HKD",
+  "products": [
+    {
+      "name": "MSI GeForce RTX5070 SHADOW 2X OC 12GB GDDR7 Graphics Card",
+      "category": "gpu",
+      "price": 7889,
+      "maxPrice": 7889,
+      "originalPrice": null
+    },
+    {
+      "name": "GAINWARD RTX 5070 Ti PHOENIX-S GS 16GB",
+      "category": "gpu",
+      "price": 12889,
+      "maxPrice": 12889,
+      "originalPrice": null
+    },
+    {
+      "name": "Inno3D GeForce RTX 5080 X3 16GB GDDR7 Graphics Card",
+      "category": "gpu",
+      "price": 15989,
+      "maxPrice": 15989,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS GeForce RTX 5080 16GB GDDR7 Noctua OC Edition",
+      "category": "gpu",
+      "price": 21989,
+      "maxPrice": 21989,
+      "originalPrice": null
+    },
+    {
+      "name": "Kingston Beast RGB DDR5-6000MHz 32GB(16GB*2) CL30 KF560C30BBEAK2-32",
+      "category": "ram",
+      "price": 5490,
+      "maxPrice": 5490,
+      "originalPrice": null
+    },
+    {
+      "name": "Kingston Beast DDR5-6000MHz 32GB(16GB*2) CL30 KF560C30BBEK2-32",
+      "category": "ram",
+      "price": 5390,
+      "maxPrice": 5390,
+      "originalPrice": null
+    },
+    {
+      "name": "Kingston Beast White DDR5-6000MHz 64GB(32GB*2) CL30 KF560C30BWEK2-64",
+      "category": "ram",
+      "price": 10800,
+      "maxPrice": 10800,
+      "originalPrice": null
+    },
+    {
+      "name": "Kingston Beast White DDR5-6000MHz 32GB(16GB*2) CL30 KF560C30BWEK2-32",
+      "category": "ram",
+      "price": 5390,
+      "maxPrice": 5390,
+      "originalPrice": null
+    },
+    {
+      "name": "Kingston Beast DDR5-6000MHz 64GB(32GB*2) CL36 KF560C36BBE2K2-64",
+      "category": "ram",
+      "price": 9890,
+      "maxPrice": 9890,
+      "originalPrice": null
+    },
+    {
+      "name": "Kingston Beast RGB DDR5-5600MHz 64GB(32GB*2) CL36 KF556C36BBEAK2-64",
+      "category": "ram",
+      "price": 9290,
+      "maxPrice": 9290,
+      "originalPrice": null
+    },
+    {
+      "name": "Kingston Beast RGB DDR5-5600MHz 32GB(16GB*2) CL36 KF556C36BBEAK2-32",
+      "category": "ram",
+      "price": 4690,
+      "maxPrice": 4690,
+      "originalPrice": null
+    },
+    {
+      "name": "Kingston Beast DDR5-5600MHz 64GB(32GB*2) CL36 KF556C36BBEK2-64",
+      "category": "ram",
+      "price": 9190,
+      "maxPrice": 9190,
+      "originalPrice": null
+    },
+    {
+      "name": "Kingston Beast DDR5-5600MHz 32GB(16GB*2) CL36 KF556C36BBEK2-32",
+      "category": "ram",
+      "price": 4590,
+      "maxPrice": 4590,
+      "originalPrice": null
+    },
+    {
+      "name": "Kingston ValueRAM DDR5-5600 16GB (1×16GB) CL46 DIMM KVR56U46BS8-16",
+      "category": "ram",
+      "price": 2340,
+      "maxPrice": 2340,
+      "originalPrice": null
+    },
+    {
+      "name": "Kingston ValueRAM DDR4-3200 16GB (1×16GB) CL22 SODIMM KVR32S22D8/16",
+      "category": "ram",
+      "price": 1510,
+      "maxPrice": 1510,
+      "originalPrice": null
+    },
+    {
+      "name": "Samsung 9100 PRO 1TB PCIe 5.0 NVMe M.2 SSD (Non Heatsink-1TB)",
+      "category": "ssd",
+      "price": 1960,
+      "maxPrice": 1960,
+      "originalPrice": null
+    },
+    {
+      "name": "Crucial P310 1TB PCIe 4.0 NVMe M.2 SSD",
+      "category": "ssd",
+      "price": 1960,
+      "maxPrice": 1960,
+      "originalPrice": null
+    },
+    {
+      "name": "Crucial P510 Gen5 1TB PCIe 5.0 NVMe M.2 SSD",
+      "category": "ssd",
+      "price": 1399,
+      "maxPrice": 1399,
+      "originalPrice": null
+    },
+    {
+      "name": "WD Black SN850X 1TB PCIe 4.0 NVMe M.2 SSD",
+      "category": "ssd",
+      "price": 1799,
+      "maxPrice": 1799,
+      "originalPrice": null
+    },
+    {
+      "name": "ZhiTai Ti600 1TB M.2 NVMe Gen4 SSD",
+      "category": "ssd",
+      "price": 990,
+      "maxPrice": 990,
+      "originalPrice": null
+    },
+    {
+      "name": "NZXT Kraken X73 RGB 360mm CPU Liquid Cooler",
+      "category": "cooling",
+      "price": 1740,
+      "maxPrice": 1740,
+      "originalPrice": null
+    },
+    {
+      "name": "NZXT Kraken X63 RGB 280mm CPU Liquid Cooler",
+      "category": "cooling",
+      "price": 1440,
+      "maxPrice": 1440,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS / ACER / MSI",
+      "category": "charger",
+      "price": 550,
+      "maxPrice": 850,
+      "originalPrice": null
+    },
+    {
+      "name": "HP",
+      "category": "charger",
+      "price": 550,
+      "maxPrice": 850,
+      "originalPrice": null
+    },
+    {
+      "name": "LENOVO",
+      "category": "charger",
+      "price": 550,
+      "maxPrice": 850,
+      "originalPrice": null
+    },
+    {
+      "name": "FUJISU / SONY / TOSHIBA",
+      "category": "charger",
+      "price": 380,
+      "maxPrice": 850,
+      "originalPrice": null
+    },
+    {
+      "name": "DELL",
+      "category": "charger",
+      "price": 380,
+      "maxPrice": 850,
+      "originalPrice": null
+    },
+    {
+      "name": "SAMSUNG",
+      "category": "charger",
+      "price": 380,
+      "maxPrice": 850,
+      "originalPrice": null
+    },
+    {
+      "name": "APPLE / AVITA / CHIWEI / LG / SURFACE",
+      "category": "charger",
+      "price": 380,
+      "maxPrice": 850,
+      "originalPrice": null
+    },
+    {
+      "name": "Samsung 860 EVO SATA 2.5\" SSD 500GB",
+      "category": "other",
+      "price": 480,
+      "maxPrice": 480,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR RMe Series Fully Modular Low-Noise Power Supplies",
+      "category": "other",
+      "price": 849,
+      "maxPrice": 849,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR RM850e - Fully Modular Low-Noise ATX Power Supply - White",
+      "category": "other",
+      "price": 1029,
+      "maxPrice": 1029,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR 600W PCIe 5.0 12VHPWR Type-4",
+      "category": "other",
+      "price": 199,
+      "maxPrice": 199,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 VITA GM 850W 80Plus Gold 金牌 全模組 火牛 - Black 黑色",
+      "category": "other",
+      "price": 900,
+      "maxPrice": 900,
+      "originalPrice": 1050
+    },
+    {
+      "name": "GPU PRICE LIST",
+      "category": "other",
+      "price": 7874,
+      "maxPrice": 83999,
+      "originalPrice": null
+    },
+    {
+      "name": "SilverStone SST-SX1000 Platinum SFX",
+      "category": "psu",
+      "price": 1850,
+      "maxPrice": 1850,
+      "originalPrice": 1880
+    },
+    {
+      "name": "SilverStone SST-SX750 Platinum SFX",
+      "category": "psu",
+      "price": 1099,
+      "maxPrice": 1099,
+      "originalPrice": 1180
+    },
+    {
+      "name": "SilverStone SX700-G",
+      "category": "psu",
+      "price": 950,
+      "maxPrice": 950,
+      "originalPrice": 1020
+    },
+    {
+      "name": "SilverStone SX650-G",
+      "category": "psu",
+      "price": 800,
+      "maxPrice": 800,
+      "originalPrice": 835
+    },
+    {
+      "name": "SilverStone SX500-G",
+      "category": "psu",
+      "price": 650,
+      "maxPrice": 650,
+      "originalPrice": 695
+    },
+    {
+      "name": "NZXT C650 650W 80Plus Gold Fully Modular",
+      "category": "psu",
+      "price": 729,
+      "maxPrice": 729,
+      "originalPrice": 749
+    },
+    {
+      "name": "NZXT C750 750W 80Plus Gold Fully Modular",
+      "category": "psu",
+      "price": 839,
+      "maxPrice": 839,
+      "originalPrice": 859
+    },
+    {
+      "name": "GP-650 BK 650W 80 PLUS 銅牌電源供應器",
+      "category": "psu",
+      "price": 270,
+      "maxPrice": 270,
+      "originalPrice": 355
+    },
+    {
+      "name": "ASUS ROG-THOR-1200P3-GAMING",
+      "category": "psu",
+      "price": 3250,
+      "maxPrice": 3250,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS",
+      "category": "psu",
+      "price": 5299,
+      "maxPrice": 5299,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS ROG-THOR-1000P3-GAMING",
+      "category": "psu",
+      "price": 2999,
+      "maxPrice": 2999,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS ROG-LOKI-1000P-SFX-L-GAMING",
+      "category": "psu",
+      "price": 1999,
+      "maxPrice": 1999,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS-PRO-WS-2200P",
+      "category": "psu",
+      "price": 4599,
+      "maxPrice": 4599,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS-PRO-WS-1600P",
+      "category": "psu",
+      "price": 3599,
+      "maxPrice": 3599,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS ROG-STRIX-1200P-GAMING W/ROG E",
+      "category": "psu",
+      "price": 2199,
+      "maxPrice": 2199,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS ROG-STRIX-1200P-GAMING",
+      "category": "psu",
+      "price": 1999,
+      "maxPrice": 1999,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS ROG-STRIX-1000P-GAMING-WHITE",
+      "category": "psu",
+      "price": 1850,
+      "maxPrice": 1850,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS ROG-STRIX-1000P-GAMING",
+      "category": "psu",
+      "price": 1799,
+      "maxPrice": 1799,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS TUF-GAMING-1000G-WHITE",
+      "category": "psu",
+      "price": 1499,
+      "maxPrice": 1499,
+      "originalPrice": null
+    },
+    {
+      "name": "TUF-GAMING-1200G",
+      "category": "psu",
+      "price": 1899,
+      "maxPrice": 1899,
+      "originalPrice": null
+    },
+    {
+      "name": "TUF-GAMING-1200G",
+      "category": "psu",
+      "price": 1899,
+      "maxPrice": 1899,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS TUF-GAMING-850G",
+      "category": "psu",
+      "price": 1299,
+      "maxPrice": 1299,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS TUF Gaming 750W ATX3.0 80 Plus Gold Fully Modular PSU",
+      "category": "psu",
+      "price": 1199,
+      "maxPrice": 1199,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS Prime 850W Gold",
+      "category": "psu",
+      "price": 830,
+      "maxPrice": 830,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS Prime 750W Gold",
+      "category": "psu",
+      "price": 830,
+      "maxPrice": 830,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS PRIME-750B-BLACK",
+      "category": "psu",
+      "price": 619,
+      "maxPrice": 619,
+      "originalPrice": null
+    },
+    {
+      "name": "PRIME-650B-BLACK",
+      "category": "psu",
+      "price": 519,
+      "maxPrice": 519,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS ROG EQUALIZER",
+      "category": "psu",
+      "price": 379,
+      "maxPrice": 379,
+      "originalPrice": null
+    },
+    {
+      "name": "ROG EQUALIZER (WHITE)",
+      "category": "psu",
+      "price": 379,
+      "maxPrice": 379,
+      "originalPrice": null
+    },
+    {
+      "name": "MSI MLG MEG Ai1600T PCIE5",
+      "category": "psu",
+      "price": 5299,
+      "maxPrice": 5299,
+      "originalPrice": null
+    },
+    {
+      "name": "MSIMLG A850GLS MLG EDITION",
+      "category": "psu",
+      "price": 1049,
+      "maxPrice": 1049,
+      "originalPrice": null
+    },
+    {
+      "name": "MSI MPG MPG Ai1600TS PCIE5",
+      "category": "psu",
+      "price": 3199,
+      "maxPrice": 3199,
+      "originalPrice": null
+    },
+    {
+      "name": "MSI MPG MPG Ai1300TS PCIE5",
+      "category": "psu",
+      "price": 2699,
+      "maxPrice": 2699,
+      "originalPrice": null
+    },
+    {
+      "name": "MSI MAG A1200PLS PCIE5",
+      "category": "psu",
+      "price": 1649,
+      "maxPrice": 1649,
+      "originalPrice": null
+    },
+    {
+      "name": "MSI MAG A1000PLS PCIE5",
+      "category": "psu",
+      "price": 1449,
+      "maxPrice": 1449,
+      "originalPrice": null
+    },
+    {
+      "name": "MSIMAG PRO A1000PL PCIE5",
+      "category": "psu",
+      "price": 1149,
+      "maxPrice": 1149,
+      "originalPrice": null
+    },
+    {
+      "name": "MSIMAG PRO A850PL PCIE5",
+      "category": "psu",
+      "price": 979,
+      "maxPrice": 979,
+      "originalPrice": null
+    },
+    {
+      "name": "MSIMAG A750GLS PCIE5",
+      "category": "psu",
+      "price": 799,
+      "maxPrice": 799,
+      "originalPrice": null
+    },
+    {
+      "name": "MSI MAG A650GLS PCIE5",
+      "category": "psu",
+      "price": 629,
+      "maxPrice": 629,
+      "originalPrice": null
+    },
+    {
+      "name": "MSI MAG A850GL PCIE5",
+      "category": "psu",
+      "price": 759,
+      "maxPrice": 759,
+      "originalPrice": null
+    },
+    {
+      "name": "MSI MAG A750GL PCIE5",
+      "category": "psu",
+      "price": 659,
+      "maxPrice": 659,
+      "originalPrice": null
+    },
+    {
+      "name": "MSI MAG A650GL",
+      "category": "psu",
+      "price": 579,
+      "maxPrice": 579,
+      "originalPrice": null
+    },
+    {
+      "name": "MSI MAG A750BN PCIE5 III",
+      "category": "psu",
+      "price": 459,
+      "maxPrice": 459,
+      "originalPrice": null
+    },
+    {
+      "name": "MSIMAG A750BN PCIE5 III",
+      "category": "psu",
+      "price": 459,
+      "maxPrice": 459,
+      "originalPrice": null
+    },
+    {
+      "name": "MSIMAG A650BN PCIE5 III",
+      "category": "psu",
+      "price": 399,
+      "maxPrice": 399,
+      "originalPrice": null
+    },
+    {
+      "name": "MSI MAG A650BNL WHITE",
+      "category": "psu",
+      "price": 349,
+      "maxPrice": 349,
+      "originalPrice": null
+    },
+    {
+      "name": "MSI MAG A650BNL",
+      "category": "psu",
+      "price": 329,
+      "maxPrice": 329,
+      "originalPrice": null
+    },
+    {
+      "name": "MSI MAG A600DN",
+      "category": "psu",
+      "price": 299,
+      "maxPrice": 299,
+      "originalPrice": null
+    },
+    {
+      "name": "Cooler Master MWE Gold V3 ATX 3.1 Non-Modular 750W 80Plus Gold 金牌 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 549,
+      "maxPrice": 549,
+      "originalPrice": null
+    },
+    {
+      "name": "Cooler Master MWE Gold V3 ATX 3.1 Non-Modular 750W 80Plus Gold 金牌 火牛 - White 白色",
+      "category": "psu",
+      "price": 549,
+      "maxPrice": 549,
+      "originalPrice": null
+    },
+    {
+      "name": "Cooler Master MWE Gold V3 ATX 3.1 Non-Modular 850W 80Plus Gold 金牌 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 599,
+      "maxPrice": 599,
+      "originalPrice": null
+    },
+    {
+      "name": "SF1000 Fully Modular 80 PLUS Platinum SFX Power Supply",
+      "category": "psu",
+      "price": 1749,
+      "maxPrice": 1749,
+      "originalPrice": null
+    },
+    {
+      "name": "SF850 Fully Modular 80 PLUS Platinum SFX Power Supply",
+      "category": "psu",
+      "price": 1399,
+      "maxPrice": 1399,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR 750W SF750 SFX ATX3.1 80Plus Platinum Full Modular Power Supply",
+      "category": "psu",
+      "price": 1199,
+      "maxPrice": 1199,
+      "originalPrice": null
+    },
+    {
+      "name": "Cooler Master MWE Gold V3 ATX 3.1 Non-Modular 850W 80Plus Gold 金牌 火牛 - White 白色",
+      "category": "psu",
+      "price": 599,
+      "maxPrice": 599,
+      "originalPrice": null
+    },
+    {
+      "name": "SF1000L Fully Modular Low-Noise SFX Power Supply",
+      "category": "psu",
+      "price": 1499,
+      "maxPrice": 1499,
+      "originalPrice": null
+    },
+    {
+      "name": "SF850L Fully Modular Low-Noise SFX Power Supply",
+      "category": "psu",
+      "price": 1199,
+      "maxPrice": 1199,
+      "originalPrice": null
+    },
+    {
+      "name": "Cooler Master ELITE GOLD 750 750W 80Plus Gold 金牌 全模組 火牛",
+      "category": "psu",
+      "price": 599,
+      "maxPrice": 599,
+      "originalPrice": null
+    },
+    {
+      "name": "Cooler Master ELITE GOLD 850 850W 80Plus Gold 金牌 全模組 火牛",
+      "category": "psu",
+      "price": 649,
+      "maxPrice": 649,
+      "originalPrice": null
+    },
+    {
+      "name": "Cooler Master ELITE GOLD 1000 1000W 80Plus Gold 金牌 全模組 火牛",
+      "category": "psu",
+      "price": 899,
+      "maxPrice": 899,
+      "originalPrice": null
+    },
+    {
+      "name": "AX1600i Digital ATX Power Supply",
+      "category": "psu",
+      "price": 3799,
+      "maxPrice": 3799,
+      "originalPrice": null
+    },
+    {
+      "name": "Cooler Master ELITE GOLD 1200 1200W 80Plus Gold 金牌 全模組 火牛",
+      "category": "psu",
+      "price": 999,
+      "maxPrice": 999,
+      "originalPrice": null
+    },
+    {
+      "name": "Corsair HX1500i 1500W Cybenetics Platinum",
+      "category": "psu",
+      "price": 2659,
+      "maxPrice": 2659,
+      "originalPrice": null
+    },
+    {
+      "name": "Corsair HX1200I-2-ATX3 1200W ATX3.1,PCIe5.1, 80PLUS Platinum Full Modular Power Supply",
+      "category": "psu",
+      "price": 2359,
+      "maxPrice": 2359,
+      "originalPrice": null
+    },
+    {
+      "name": "Corsair HX1000i 1000W 80Plus Platinum",
+      "category": "psu",
+      "price": 1999,
+      "maxPrice": 1999,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR RM1200x SHIFT 80 PLUS Gold Fully Modular ATX Power Supply",
+      "category": "psu",
+      "price": 1799,
+      "maxPrice": 1799,
+      "originalPrice": null
+    },
+    {
+      "name": "Corsair RM1000x SHIFT 1000W ATX 3.1",
+      "category": "psu",
+      "price": 1569,
+      "maxPrice": 1569,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR RMx SHIFT Series fully modular power supplies",
+      "category": "psu",
+      "price": 1799,
+      "maxPrice": 1799,
+      "originalPrice": null
+    },
+    {
+      "name": "COUGAR GR 850W 80 PLUS GOLD ATX 3.1 Fully Modular Power Supply",
+      "category": "psu",
+      "price": 588,
+      "maxPrice": 588,
+      "originalPrice": null
+    },
+    {
+      "name": "Corsair RM1200x SHIFT 白色1200W ATX3.0 80PLUS Gold Full Modular Power Supply",
+      "category": "psu",
+      "price": 1799,
+      "maxPrice": 1799,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR RM1000x SHIFT 80 PLUS Gold",
+      "category": "psu",
+      "price": 1300,
+      "maxPrice": 1300,
+      "originalPrice": null
+    },
+    {
+      "name": "Cougar GR1000 1000W Gold Fully Modular ATX3.1 Power Supply",
+      "category": "psu",
+      "price": 699,
+      "maxPrice": 699,
+      "originalPrice": null
+    },
+    {
+      "name": "DEEPCOOL PL750D 750W ATX 3.1 80Plus Bronze 銅牌 火牛",
+      "category": "psu",
+      "price": 399,
+      "maxPrice": 399,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR 1000W RM1000X-PCIE5.1 80Plus Gold Full Modular Power Supply",
+      "category": "psu",
+      "price": 1399,
+      "maxPrice": 1399,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR 850W RM850X-PCIE5.1 80Plus Gold Full Modular Power Supply",
+      "category": "psu",
+      "price": 1029,
+      "maxPrice": 1029,
+      "originalPrice": null
+    },
+    {
+      "name": "Corsair RMe Series RM1000e Fully Modular Low-Noise ATX Power Supply v2",
+      "category": "psu",
+      "price": 1399,
+      "maxPrice": 1399,
+      "originalPrice": null
+    },
+    {
+      "name": "DEEPCOOL PQ850G 850W 80Plus Gold 金牌 全模組 火牛",
+      "category": "psu",
+      "price": 699,
+      "maxPrice": 699,
+      "originalPrice": null
+    },
+    {
+      "name": "DEEPCOOL PN1000D 1000W 80Plus Gold 金牌 火牛",
+      "category": "psu",
+      "price": 1098,
+      "maxPrice": 1098,
+      "originalPrice": null
+    },
+    {
+      "name": "DEEPCOOL PQ1200G 1200W 80Plus Gold 金牌 全模組 火牛",
+      "category": "psu",
+      "price": 1249,
+      "maxPrice": 1249,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR RM850e Fully Modular Low-Noise ATX Power Supply",
+      "category": "psu",
+      "price": 899,
+      "maxPrice": 899,
+      "originalPrice": null
+    },
+    {
+      "name": "RM750e Fully Modular Low-Noise ATX Power Supply",
+      "category": "psu",
+      "price": 799,
+      "maxPrice": 799,
+      "originalPrice": null
+    },
+    {
+      "name": "Corsair RM1200E-PCIE5.1 ATX3.1 1200W 80PLUS Gold Full Modular Power Supply",
+      "category": "psu",
+      "price": 1310,
+      "maxPrice": 1310,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR 1000W RM1000E-PCIE5.1 ATX 3.1 Cybenetics Platinum Full Modular Power Supply",
+      "category": "psu",
+      "price": 1449,
+      "maxPrice": 1449,
+      "originalPrice": null
+    },
+    {
+      "name": "NZXT C850 Gold Core ATX 3.1 850W 80Plus Gold 金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 829,
+      "maxPrice": 829,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR 850W RM850E-PCIE5.1 ATX3.1 Cybenetics Gold Full Modular Power Supply",
+      "category": "psu",
+      "price": 969,
+      "maxPrice": 969,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR RM1000e - Fully Modular Low-Noise ATX Power Supply - White",
+      "category": "psu",
+      "price": 1669,
+      "maxPrice": 1669,
+      "originalPrice": null
+    },
+    {
+      "name": "NZXT C850 Gold ATX 3.1 850W 80Plus Gold 金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 999,
+      "maxPrice": 999,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR RM750e - Fully Modular Low-Noise ATX Power Supply - White",
+      "category": "psu",
+      "price": 1099,
+      "maxPrice": 1099,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR RM850 — 850 Watt 80 PLUS Gold Fully Modular ATX PSU",
+      "category": "psu",
+      "price": 1099,
+      "maxPrice": 1099,
+      "originalPrice": null
+    },
+    {
+      "name": "NZXT C850 Gold ATX 3.1 850W 80Plus Gold 金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 999,
+      "maxPrice": 999,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR RM750 — 750 Watt 80 PLUS Gold Fully Modular ATX PSU",
+      "category": "psu",
+      "price": 999,
+      "maxPrice": 999,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR RM650 — 650 Watt 80 PLUS Gold Fully Modular ATX Power Supply",
+      "category": "psu",
+      "price": 749,
+      "maxPrice": 749,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR RM550x 80 PLUS Gold Fully Modular ATX Power Supply",
+      "category": "psu",
+      "price": 699,
+      "maxPrice": 699,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR CX650F RGB White — 650 Watt 80 Plus® Bronze Certified Fully Modular RGB White PSU",
+      "category": "psu",
+      "price": 829,
+      "maxPrice": 829,
+      "originalPrice": null
+    },
+    {
+      "name": "NZXT C1000 Gold Core ATX 3.1 1000W 80Plus Gold 金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 1029,
+      "maxPrice": 1029,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR CX550F RGB White — 550 Watt 80 Plus® Bronze Certified Fully Modular RGB White PSU",
+      "category": "psu",
+      "price": 769,
+      "maxPrice": 769,
+      "originalPrice": null
+    },
+    {
+      "name": "CORSAIR 650W CX650 80Plus Bronze Power Supply",
+      "category": "psu",
+      "price": 399,
+      "maxPrice": 399,
+      "originalPrice": null
+    },
+    {
+      "name": "NZXT C1000 Gold ATX 3.1 1000W 80Plus Gold 金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 1298,
+      "maxPrice": 1298,
+      "originalPrice": null
+    },
+    {
+      "name": "Corsair CX750 750W 80 PLUS Bronze ATX Power Supply",
+      "category": "psu",
+      "price": 459,
+      "maxPrice": 459,
+      "originalPrice": null
+    },
+    {
+      "name": "NZXT C1000 Gold ATX 3.1 1000W 80Plus Gold 金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 1298,
+      "maxPrice": 1298,
+      "originalPrice": null
+    },
+    {
+      "name": "ASUS ROG-STRIX-1200P-GAMING WITH ROG Equalizer 1200W PLATINUM 80PLUS PSU",
+      "category": "psu",
+      "price": 699,
+      "maxPrice": 699,
+      "originalPrice": null
+    },
+    {
+      "name": "NZXT C1200 Gold ATX 3.1 1200W 80Plus Gold 金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 1699,
+      "maxPrice": 1699,
+      "originalPrice": null
+    },
+    {
+      "name": "NZXT C1200 Gold ATX 3.1 1200W 80Plus Gold 金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 1699,
+      "maxPrice": 1699,
+      "originalPrice": null
+    },
+    {
+      "name": "GameMax GP-650 650W 80Plus Bronze",
+      "category": "psu",
+      "price": 355,
+      "maxPrice": 355,
+      "originalPrice": null
+    },
+    {
+      "name": "GAMEMAX GP-650 650W 80Plus Bronze",
+      "category": "psu",
+      "price": 370,
+      "maxPrice": 370,
+      "originalPrice": null
+    },
+    {
+      "name": "NZXT C1500 Platinum ATX 3.1 1500W 80Plus Platinum 鉑金牌 全模組 火牛",
+      "category": "psu",
+      "price": 2599,
+      "maxPrice": 2599,
+      "originalPrice": null
+    },
+    {
+      "name": "GameMax 80 plus Bronze Certified GP-750 None-Modular PSU",
+      "category": "psu",
+      "price": 399,
+      "maxPrice": 399,
+      "originalPrice": null
+    },
+    {
+      "name": "GAMEMAX GP-750 WH Power Supply",
+      "category": "psu",
+      "price": 415,
+      "maxPrice": 415,
+      "originalPrice": null
+    },
+    {
+      "name": "Gamemax SFX Series 650W 80 Plus Gold Power Supply",
+      "category": "psu",
+      "price": 590,
+      "maxPrice": 590,
+      "originalPrice": null
+    },
+    {
+      "name": "NZXT C850 SFX Gold ATX 3.1 850W 80Plus Gold 金牌 全模組 火牛",
+      "category": "psu",
+      "price": 1569,
+      "maxPrice": 1569,
+      "originalPrice": null
+    },
+    {
+      "name": "GS-650G WH (White) 80 PLUS Gold 金牌全模組電源",
+      "category": "psu",
+      "price": 595,
+      "maxPrice": 595,
+      "originalPrice": null
+    },
+    {
+      "name": "GAMEMAX - GS-850G Black SFX ATX3.1",
+      "category": "psu",
+      "price": 690,
+      "maxPrice": 690,
+      "originalPrice": null
+    },
+    {
+      "name": "GameMax GS-850G 850W ATX3.1 80Plus Gold",
+      "category": "psu",
+      "price": 695,
+      "maxPrice": 695,
+      "originalPrice": null
+    },
+    {
+      "name": "GX PRO 1050G 80 Plus Gold Modular Power Supply",
+      "category": "psu",
+      "price": 690,
+      "maxPrice": 690,
+      "originalPrice": null
+    },
+    {
+      "name": "Cooler Master GX Gold 1250 ATX3.0",
+      "category": "psu",
+      "price": 790,
+      "maxPrice": 790,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic 750W Focus GX-750 (2024) ATX3.1 80Plus Gold Full Modular Power Supply",
+      "category": "psu",
+      "price": 395,
+      "maxPrice": 395,
+      "originalPrice": null
+    },
+    {
+      "name": "GAMEMAX GM 600W 80+ Bronze Plus Efficient Power Supply",
+      "category": "psu",
+      "price": 435,
+      "maxPrice": 435,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic G12 GC (2024) 850W 80Plus Gold 金牌 火牛",
+      "category": "psu",
+      "price": 769,
+      "maxPrice": 769,
+      "originalPrice": null
+    },
+    {
+      "name": "GAMEMAX GM 700W 80+ Bronze Plus Efficient Power Supply",
+      "category": "psu",
+      "price": 475,
+      "maxPrice": 475,
+      "originalPrice": null
+    },
+    {
+      "name": "GAMEMAX RGB PRO 850G-Gaming RGB Power Supply",
+      "category": "psu",
+      "price": 645,
+      "maxPrice": 645,
+      "originalPrice": null
+    },
+    {
+      "name": "GAMEMAX RGB PRO 750G-Gaming RGB Power Supply",
+      "category": "psu",
+      "price": 595,
+      "maxPrice": 595,
+      "originalPrice": null
+    },
+    {
+      "name": "GAMEMAX GZ 850w GOLD Power Supply",
+      "category": "psu",
+      "price": 630,
+      "maxPrice": 630,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic Core V2 GX-750 黑色 ATX3.1 PCIE 5.1 750W Fully Modular Power Supply - 80 PLUS Gold",
+      "category": "psu",
+      "price": 839,
+      "maxPrice": 839,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic Core V2 GX-750 白色 ATX3.1 PCIE 5.1 750W Fully Modular Power Supply - 80 PLUS Gold",
+      "category": "psu",
+      "price": 879,
+      "maxPrice": 879,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic FOCUS GX ATX 3 (2024) 750W 80 Plus Gold 金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 1080,
+      "maxPrice": 1080,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic FOCUS GX White ATX 3 (2024) 750W 80 Plus Gold 金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 1090,
+      "maxPrice": 1090,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic FOCUS GX ATX 3 (2024) 850W 80 Plus Gold 金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 1259,
+      "maxPrice": 1259,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic FOCUS GX White ATX 3 (2024) 850W 80 Plus Gold 金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 1269,
+      "maxPrice": 1269,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic FOCUS GX ATX 3 (2024) 1000W 80 Plus Gold 金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 1488,
+      "maxPrice": 1488,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic FOCUS GX White ATX 3 (2024) 1000W 80 Plus Gold 金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 1498,
+      "maxPrice": 1498,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic VERTEX PX ATX 3.1 1000W 80Plus Platinum 鉑金牌 全模組 火牛",
+      "category": "psu",
+      "price": 1949,
+      "maxPrice": 1949,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic VERTEX GX ATX 3.1 1000W 80Plus Gold 金牌 全模組 火牛",
+      "category": "psu",
+      "price": 1688,
+      "maxPrice": 1688,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic VERTEX GX ATX 3.1 1200W 80Plus Gold 金牌 全模組 火牛",
+      "category": "psu",
+      "price": 1999,
+      "maxPrice": 1999,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic VERTEX PX ATX 3.1 1200W 80Plus Platinum 鉑金牌 全模組 火牛",
+      "category": "psu",
+      "price": 2399,
+      "maxPrice": 2399,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic PRIME TX ATX 3.1 1300W 80Plus Titanium 鈦金牌 全模組 火牛",
+      "category": "psu",
+      "price": 3499,
+      "maxPrice": 3499,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic PRIME PX ATX 3.1 1600W 80Plus Platinum 鉑金牌 全模組 火牛",
+      "category": "psu",
+      "price": 3599,
+      "maxPrice": 3599,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic PRIME TX ATX 3.1 1600W 80Plus Titanium 鈦金牌 全模組 火牛",
+      "category": "psu",
+      "price": 4380,
+      "maxPrice": 4380,
+      "originalPrice": null
+    },
+    {
+      "name": "Seasonic PRIME PX ATX 3 2200W (2024) 80Plus Platinum 鉑金牌 全模組 火牛",
+      "category": "psu",
+      "price": 4490,
+      "maxPrice": 4490,
+      "originalPrice": null
+    },
+    {
+      "name": "Segotep 1300W Full Modular 80 Plus Platinum",
+      "category": "psu",
+      "price": 1599,
+      "maxPrice": 1599,
+      "originalPrice": null
+    },
+    {
+      "name": "Segotep AM850W 80 Plus 850W PSU",
+      "category": "psu",
+      "price": 749,
+      "maxPrice": 749,
+      "originalPrice": null
+    },
+    {
+      "name": "Segotep PM850W 850W ATX 3.1 PCIe 5.1 80 Plus Platinum Fully Modular PSU 白色",
+      "category": "psu",
+      "price": 779,
+      "maxPrice": 779,
+      "originalPrice": null
+    },
+    {
+      "name": "KL-1250G (BK), 1250W Full modular, 80 PLUS Gold 金牌, ATX3.0, PCIe 5.0",
+      "category": "psu",
+      "price": 1399,
+      "maxPrice": 1399,
+      "originalPrice": null
+    },
+    {
+      "name": "GM1250W (BK), 1250W Full modular, 80 PLUS Gold 金牌, ATX3.1, PCIe 5.1",
+      "category": "psu",
+      "price": 1099,
+      "maxPrice": 1099,
+      "originalPrice": null
+    },
+    {
+      "name": "GM1000W (BK), 1000W Full modular, 80 PLUS Gold 金牌, ATX3.1, PCIe 5.1",
+      "category": "psu",
+      "price": 899,
+      "maxPrice": 899,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP VITA GM 1000W WHITE 白色 ATX3.1 PCI-E 5.1 12V-2x6 80 Plus Gold Fully Modular Power Supply VITA-1000GM WT",
+      "category": "psu",
+      "price": 949,
+      "maxPrice": 949,
+      "originalPrice": null
+    },
+    {
+      "name": "GM750W (WH), 750W Full modular, 80 PLUS Gold 金牌, ATX3.1, PCIe 5.1",
+      "category": "psu",
+      "price": 579,
+      "maxPrice": 579,
+      "originalPrice": null
+    },
+    {
+      "name": "AM850W (BK), 850W Full Modular, 80 PLUS 230V EU, PCIe 5.1",
+      "category": "psu",
+      "price": 559,
+      "maxPrice": 559,
+      "originalPrice": null
+    },
+    {
+      "name": "AM850W (WH), 850W Full Modular, 80 PLUS 230V EU, PCIe 5.1",
+      "category": "psu",
+      "price": 589,
+      "maxPrice": 589,
+      "originalPrice": null
+    },
+    {
+      "name": "AN750W (BK), 750W, 80 PLUS 230V EU",
+      "category": "psu",
+      "price": 329,
+      "maxPrice": 329,
+      "originalPrice": null
+    },
+    {
+      "name": "AN750W (WH), 750W, 80 PLUS 230V EU",
+      "category": "psu",
+      "price": 369,
+      "maxPrice": 369,
+      "originalPrice": null
+    },
+    {
+      "name": "AN650W (BK), 650W, 80 PLUS 230V EU",
+      "category": "psu",
+      "price": 279,
+      "maxPrice": 279,
+      "originalPrice": null
+    },
+    {
+      "name": "Segotep AM850W 80 Plus 850W PSU, 全模組, PCie 5.1(白色)",
+      "category": "psu",
+      "price": 309,
+      "maxPrice": 309,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 HV PRO 550W 80Plus Bronze 銅牌 火牛",
+      "category": "psu",
+      "price": 349,
+      "maxPrice": 349,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 HV PRO 650W 80Plus Bronze 銅牌 火牛",
+      "category": "psu",
+      "price": 399,
+      "maxPrice": 399,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 VITA BD 750W 80Plus Bronze 銅牌 火牛",
+      "category": "psu",
+      "price": 550,
+      "maxPrice": 550,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 VITA BD 850W 80Plus Bronze 銅牌 火牛",
+      "category": "psu",
+      "price": 650,
+      "maxPrice": 650,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 VITA GD 750W 80Plus Gold 金牌 火牛",
+      "category": "psu",
+      "price": 700,
+      "maxPrice": 700,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 VITA GD 850W 80Plus Gold 金牌 火牛",
+      "category": "psu",
+      "price": 800,
+      "maxPrice": 800,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 VITA GM 750W 80Plus Gold 金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 800,
+      "maxPrice": 800,
+      "originalPrice": 900
+    },
+    {
+      "name": "FSP 全漢 VITA GM 1000W 80Plus Gold 金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 1050,
+      "maxPrice": 1050,
+      "originalPrice": 1200
+    },
+    {
+      "name": "FSP 全漢 VITA GM 750W 80Plus Gold 金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 850,
+      "maxPrice": 850,
+      "originalPrice": 950
+    },
+    {
+      "name": "FSP 全漢 VITA GM 850W White 80Plus Gold 金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 1000,
+      "maxPrice": 1000,
+      "originalPrice": 1150
+    },
+    {
+      "name": "FSP 全漢 VITA GM 1000W White 80Plus Gold 金牌 全模組 火牛",
+      "category": "psu",
+      "price": 1150,
+      "maxPrice": 1150,
+      "originalPrice": 1300
+    },
+    {
+      "name": "FSP 全漢 VITA PM 750W 80Plus Platinum 鉑金牌 全模組 火牛",
+      "category": "psu",
+      "price": 900,
+      "maxPrice": 900,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 VITA PM 850W 80Plus Platinum 鉑金牌 全模組 火牛",
+      "category": "psu",
+      "price": 1050,
+      "maxPrice": 1050,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 VITA PM 1000W 80Plus Platinum 鉑金牌 全模組 火牛",
+      "category": "psu",
+      "price": 1200,
+      "maxPrice": 1200,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 Hydro PTM PRO ATX3.0 (PCIe 5.0) 1200W 80Plus Platinum 白金牌 全模組 火牛",
+      "category": "psu",
+      "price": 2099,
+      "maxPrice": 2099,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 Hydro PTM PRO ATX3.0(12V-2x6) 1650W 80Plus Platinum 白金牌 全模組 火牛",
+      "category": "psu",
+      "price": 2549,
+      "maxPrice": 2549,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 Hydro PTM X PRO ATX3.0 PCIe5.0 1200W 80Plus Platinum 白金牌 全模組 火牛",
+      "category": "psu",
+      "price": 2199,
+      "maxPrice": 2199,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 Hydro PTM X PRO ATX3.0 PCIe5.0 1200W White 80Plus Platinum 白金牌 全模組 白色火牛",
+      "category": "psu",
+      "price": 2299,
+      "maxPrice": 2299,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 Hydro Ti PRO 1000W 80Plus Titanium 鈦金牌 全模組 火牛",
+      "category": "psu",
+      "price": 2480,
+      "maxPrice": 2480,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 MEGA TI 1350W 80Plus Titanium 鈦金牌 全模組 火牛",
+      "category": "psu",
+      "price": 3800,
+      "maxPrice": 3800,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 MEGA TI 1650W 80Plus Titanium 鈦金牌 全模組 火牛",
+      "category": "psu",
+      "price": 4200,
+      "maxPrice": 4200,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 CANNON PRO (12V-2x6) 2000W 80Plus Gold 金牌 全模組 火牛",
+      "category": "psu",
+      "price": 3700,
+      "maxPrice": 3700,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 CANNON PRO (ATX3.1) 2500W 80Plus Platinum 鉑金牌 全模組 火牛",
+      "category": "psu",
+      "price": 4999,
+      "maxPrice": 4999,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 SFX 350W 80Plus Bronze 銅牌 火牛",
+      "category": "psu",
+      "price": 399,
+      "maxPrice": 399,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 SFX PRO 450W 80Plus Bronze 銅牌 火牛",
+      "category": "psu",
+      "price": 469,
+      "maxPrice": 469,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 DAGGER PRO 650W SFX 80Plus Gold 金牌 火牛",
+      "category": "psu",
+      "price": 799,
+      "maxPrice": 799,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 DAGGER PRO ATX3.0(PCIe5.0) 850W White 80Plus Gold 金牌 白色 火牛",
+      "category": "psu",
+      "price": 1350,
+      "maxPrice": 1350,
+      "originalPrice": null
+    },
+    {
+      "name": "FSP 全漢 DAGGER PRO (ATX3.1) 850W 80Plus Gold 金牌 火牛",
+      "category": "psu",
+      "price": 1299,
+      "maxPrice": 1299,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 EDGE 850W 80Plus Platinum 鉑金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 1200,
+      "maxPrice": 1200,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 EDGE 1000W 80Plus Platinum 鉑金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 1500,
+      "maxPrice": 1500,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 EDGE 1000W 80Plus Platinum 鉑金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 1600,
+      "maxPrice": 1600,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 EDGE 1300W 80Plus Platinum 鉑金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 1800,
+      "maxPrice": 1800,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 EDGE 1300W 80Plus Platinum 鉑金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 1900,
+      "maxPrice": 1900,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 EDGE GOLD 750W 80Plus Gold 金牌 全模組 火牛 - Black 黑色 w/o hub",
+      "category": "psu",
+      "price": 800,
+      "maxPrice": 800,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 EDGE GOLD 850W 80Plus Gold 金牌 全模組 火牛 - Black 黑色 w/o hub",
+      "category": "psu",
+      "price": 880,
+      "maxPrice": 880,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 EDGE GOLD 850W 80Plus Gold 金牌 全模組 火牛 - 火牛 - White 白色 w/o hub",
+      "category": "psu",
+      "price": 960,
+      "maxPrice": 960,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 EDGE GOLD 1000W 80Plus Gold 金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 1250,
+      "maxPrice": 1250,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 EDGE GOLD 1000W 80Plus Gold 金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 1250,
+      "maxPrice": 1250,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 EDGE GOLD 1200W 80Plus Gold 金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 1450,
+      "maxPrice": 1450,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 EDGE GOLD 1200W 80Plus Gold 金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 1450,
+      "maxPrice": 1450,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 RS 1000W 80Plus Gold 金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 1280,
+      "maxPrice": 1280,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 RS 1000W 80Plus Gold 金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 1320,
+      "maxPrice": 1320,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 RS 1200W 80Plus Gold 金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 1480,
+      "maxPrice": 1480,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 RS 1200W 80Plus Gold 金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 1440,
+      "maxPrice": 1440,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 SX PLATINUM 850W 80Plus Platinum 鉑金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 960,
+      "maxPrice": 960,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 SX PLATINUM 850W 80Plus Platinum 鉑金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 960,
+      "maxPrice": 960,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 SX PLATINUM 1000W 80Plus Platinum 鉑金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 1200,
+      "maxPrice": 1200,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 SX PLATINUM 1000W 80Plus Platinum 鉑金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 1200,
+      "maxPrice": 1200,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 SX PLATINUM 1200W 80Plus Platinum 鉑金牌 全模組 火牛 - Black 黑色",
+      "category": "psu",
+      "price": 1300,
+      "maxPrice": 1300,
+      "originalPrice": null
+    },
+    {
+      "name": "LIAN LI 聯力 SX PLATINUM 1200W 80Plus Platinum 鉑金牌 全模組 火牛 - White 白色",
+      "category": "psu",
+      "price": 1300,
+      "maxPrice": 1300,
+      "originalPrice": null
+    },
+    {
+      "name": "Thermaltake Toughpower GF1 ARGB 850W 80 Plus Gold Fully Modular PSU",
+      "category": "psu",
+      "price": 650,
+      "maxPrice": 650,
+      "originalPrice": null
+    },
+    {
+      "name": "Thermaltake Toughpower GF1 1000W 80 Plus Gold PSU",
+      "category": "psu",
+      "price": 670,
+      "maxPrice": 670,
+      "originalPrice": null
+    },
+    {
+      "name": "Thermaltake Toughpower GF1 750W 80 Plus Gold PSU",
+      "category": "psu",
+      "price": 550,
+      "maxPrice": 550,
+      "originalPrice": null
+    },
+    {
+      "name": "Thermaltake Toughpower GF1 1200W 80 Plus",
+      "category": "psu",
+      "price": 800,
+      "maxPrice": 800,
+      "originalPrice": null
+    }
+  ]
+}
